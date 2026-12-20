@@ -1,0 +1,10 @@
+{
+  "name": "",
+  "version": 1.1,
+  "port": 80,
+  "is_active": "так",
+  "log_level": "verbose",
+  "database": {"host": "localhost", "port": 5432, "name": "Chatbot-DB"},
+  "commands": ["start", "start"],
+  "colour": "red"
+}
